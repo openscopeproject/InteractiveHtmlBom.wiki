@@ -11,6 +11,6 @@ Generated html page is fully self contained, doesn't need internet connection to
 [See demos](https://openscopeproject.org/InteractiveHtmlBomDemo/) to get better idea of capabilities of this plugin.
 
 Wiki overview:
-* [Installation page](../Installation) explains how to install the plugin.
-* [Usage page](../Usage) explains how to use it.
-* [FAQ page](../FAQ) is useful to glance over before you report an issue or ask a question.
+* [Installation page](Installation) explains how to install the plugin.
+* [Usage page](Usage) explains how to use it.
+* [FAQ page](FAQ) is useful to glance over before you report an issue or ask a question.
