@@ -1,4 +1,4 @@
-# Interactive HTML BOM generation plugin for KiCad EDA
+# Interactive HTML BOM plugin for KiCad
 
 This plugin was born from necessity of generating convenient BOM listing with ability to easily search for components and their placements on the pcb.
 
