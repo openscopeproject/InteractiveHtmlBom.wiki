@@ -6,6 +6,9 @@ Plugin is reported to work with KiCad 4 when used from command line but it can
 break any time. If you encounter issues file a bug report and I will try to fix
 them if possible but no promises.
 
+Some features (like rounded and custom shape pads) may not work on KiCad 5.0.0
+and you will get a warning about unpatched KiCad version. Just upgrade to 5.0.1 or later release.
+
 ### Q. KiCad crashes when I install this plugin (I'm using Linux)
 
 Latest distributions including but not limited to Ubuntu and Mint stopped providing wxPython package built against GTK2 and only provide one built against GTK3. Until KiCad starts working on GTK3 in these distributions (which is planned for 5.1 release) python scripting is completely broken. You will have to use the plugin from command line in the meantime.
