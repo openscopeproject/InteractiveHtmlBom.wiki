@@ -51,9 +51,11 @@ usage: generate_interactive_bom.py [-h] [--show-dialog] [--dark-mode]
                                    [--bom-view {bom-only,left-right,top-bottom}]
                                    [--layer-view {F,FB,B}] [--no-browser]
                                    [--dest-dir DEST_DIR]
+                                   [--name-format NAME_FORMAT]
                                    [--sort-order SORT_ORDER]
                                    [--blacklist BLACKLIST]
                                    [--no-blacklist-virtual]
+                                   [--blacklist-empty-val]
                                    [--netlist-file NETLIST_FILE]
                                    [--extra-fields EXTRA_FIELDS]
                                    [--variant-field VARIANT_FIELD]
@@ -88,6 +90,15 @@ optional arguments:
   --no-browser          Do not launch browser. (default: False)
   --dest-dir DEST_DIR   Destination directory for bom file relative to pcb
                         file directory. (default: bom)
+  --name-format NAME_FORMAT
+                        Output file name format supports substitutions: %f :
+                        original pcb file name without extension. %p :
+                        pcb/project title from pcb metadata. %c : company from
+                        pcb metadata. %r : revision from pcb metadata. %d :
+                        pcb date from metadata if available, file modification
+                        date otherwise. %D : bom generation date. %T : bom
+                        generation time. Extension .html will be added
+                        automatically. (default: ibom)
   --sort-order SORT_ORDER
                         Default sort order for components. Must contain "~"
                         once. (default:
@@ -97,6 +108,9 @@ optional arguments:
                         prefixes with *. E.g. "X1,MH*" (default: )
   --no-blacklist-virtual
                         Do not blacklist virtual components. (default: False)
+  --blacklist-empty-val
+                        Blacklist components with empty value. (default:
+                        False)
   --netlist-file NETLIST_FILE
                         Path to netlist or xml file. (default: None)
   --extra-fields EXTRA_FIELDS
@@ -115,6 +129,7 @@ optional arguments:
                         Name of the extra field that indicates do not populate
                         status. Components with this field not empty will be
                         blacklisted. (default: )
+
 ```
 
 ### BOM page mouse actions
