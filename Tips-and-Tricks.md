@@ -35,3 +35,6 @@ pages:
 ```
 
 A bit more context is available in [issue #65](https://github.com/openscopeproject/InteractiveHtmlBom/issues/65)
+
+User [@zen](https://github.com/zen) shared Drone CI/CD plugin that runs InteractiveHtmlBom:
+https://hub.docker.com/r/surgecloud/drone-kicad-ibom/
