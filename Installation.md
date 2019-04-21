@@ -36,4 +36,4 @@ users can do it with `ln -s <target> <link>`, in windows
 with symlinks just copy InteractiveHtmlBom folder or the whole repository into one of plugin
 directories.
 
-Note: some newer linux distributions (Ubuntu 18.04, Mint 19, Debian 10, maybe others) that don't provide wxPython package built against GTK2 are incompatible with KiCad python scripting. You can still use this plugin but only from command line. This situation is expected to be rectified in KiCad v5.1. See related [FAQ](FAQ) entry for more details.
+Note: some newer linux distributions (Ubuntu 18.04, Mint 19, Debian 10, maybe others) that don't provide wxPython package built against GTK2 are incompatible with python scripting in KiCad 5.0 and earlier. To use this plugin from pcbnew you have to update to KiCad 5.1. You can still use this plugin with older versions but only from command line.
