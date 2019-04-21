@@ -9,9 +9,9 @@ them if possible but no promises.
 Some features (like rounded and custom shape pads) may not work on KiCad 5.0.0
 and you will get a warning about unpatched KiCad version. Just upgrade to 5.0.1 or later release.
 
-### Q. KiCad crashes when I install this plugin (I'm using Linux)
+### Q. KiCad 5.0 crashes when I install this plugin (I'm using Linux)
 
-Latest distributions including but not limited to Ubuntu and Mint stopped providing wxPython package built against GTK2 and only provide one built against GTK3. Until KiCad starts working on GTK3 in these distributions (which is planned for 5.1 release) python scripting is completely broken. You will have to use the plugin from command line in the meantime.
+Latest distributions including but not limited to Ubuntu and Mint stopped providing wxPython package built against GTK2 and only provide one built against GTK3. Update to KiCad 5.1 which uses GTK3 on Linux. For previous versions you are limited to using the plugin from command line.
 
 ### Q. Generated BOM page doesn't work in IE/Opera/Netscape/Samsung browser/Kindle/My microwave that can run DOOM 3D
 
