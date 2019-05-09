@@ -156,6 +156,10 @@ Clicking on `Copy bom table to clipboard` button (located to the right of filter
 will copy tab separated values into clipboard. You can simply paste that data into Excel/Calc/Google sheets
 or any other spreadsheet software.
 
+### Touch support
+
+Pinch zoom and drag panning is supported.
+
 ### BOM keyboard shortcuts
 
 Html page supports keyboard shortcuts to perform most tasks:
