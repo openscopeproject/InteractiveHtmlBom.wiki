@@ -24,11 +24,19 @@ and will apply next time you use the plugin.
 
 ### Standalone script
 
+First determine which python version your KiCad installation supports. Go to `Help->About KiCad->Show version info` in main KiCad window and search for string `KICAD_SCRIPTING_PYTHON3`. If it says `ON` then you should use python3, otherwise python2.
+As of last update of this page only linux builds for recent distributions support python3, old linux builds, win and osx are still on python2. This plugin supports all platforms and python version combinations.
+
 On Linux simply run this in terminal:
 
 ```shell
 python2 path/to/InteractiveHtmlBom/generate_interactive_bom.py path/to/board.kicad_pcb
 ```
+or
+```shell
+python3 path/to/InteractiveHtmlBom/generate_interactive_bom.py path/to/board.kicad_pcb
+```
+
 
 On windows the trick is to use python that is bundled with KiCad so the command
 will look like this:
