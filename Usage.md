@@ -12,7 +12,7 @@ button on the top toolbar.
 If the button is not on the toolbar
 `Tools -> External Plugins... -> Generate Interactive HTML BOM` also works.
 Note that this menu is only present on builds that have KICAD_SCRIPTING_ACTION_MENU
-option turned on. In recent nightly builds you can choose to hide the plugin button in
+option turned on. In KiCad 5.1 and later you can choose to hide the plugin button in
 pcbnew preferences.
 
 After launching the plugin a settings dialog will appear. Set your preferences and click
