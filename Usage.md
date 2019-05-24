@@ -1,6 +1,8 @@
 You can use this plugin as installed Pcbnew Action Plugin or from command line as a standalone
 script.
 
+For EasyEDA projects you can only use it as a standalone script.
+
 ### Installed plugin
 
 Open Pcbnew. Draw your board, make sure it has edges drawn on Edge.Cuts layer.
@@ -44,6 +46,23 @@ will look like this:
 ```shell
 path/to/kicad/bin/python.exe .../generate_interactive_bom.py .../board.kicad_pcb
 ```
+
+**Note for EasyEDA users**
+
+For EasyEDA projects you first need to get the source file (go to board editor, `Document` -> 
+`EasyEDA File Source...` and click download) then pass downloaded json file's location as a parameter to
+the script:
+
+```shell
+python .../generate_interactive_bom.py .../board.json
+```
+If you don't have KiCad installed you may need to install wxpython library.
+
+```shell
+pip install wxpython
+```
+
+### Command line options
 
 All of the options that are configurable from the plugin settings dialog are also available 
 from command line. You can also make the configuration dialog show up by running the script with
