@@ -68,6 +68,10 @@ All of the options that are configurable from the plugin settings dialog are als
 from command line. You can also make the configuration dialog show up by running the script with
 `--show-dialog` flag. Run the script with `--help` flag to see all the options.
 
+Note: all commands that have comma separated lists as arguments can escape the comma character with backslash ('\\').
+
+Example: `--extra-fields "MFG\,MFG#,VEND1\,VEND1#"` will yield fields with names `MFG,MFG#` and `VEND1,VEND1#`.
+
 This is the output of `--help` flag as of editing this page:
 ```
 usage: generate_interactive_bom.py [-h] [--show-dialog] [--dark-mode]
