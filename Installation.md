@@ -19,11 +19,12 @@ that pcbnew is scanning for plugins by running this in scripting console:
 
 ```python
 import pcbnew
-print pcbnew.PLUGIN_DIRECTORIES_SEARCH
+print(pcbnew.PLUGIN_DIRECTORIES_SEARCH)
 ```
 
 It is recommended to chose a directory that is writable by the user that runs KiCad.
 Otherwise option to save plugin settings may not work.
+
 Using `C:\Program Files\KiCad\share\kicad\scripting\plugins` is not recommended for same reason, although using same relative path for portable installation may be a good choice.
 
 ### How to install
