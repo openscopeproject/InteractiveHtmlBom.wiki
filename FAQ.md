@@ -70,5 +70,5 @@ Feel free to ask your question over at [kicad.info thread about this plugin](htt
 I'm glad you like this tool and I appreciate that you are willing to help. Really, thank you.
 
 However I'm doing well for myself and am working on this for fun and for free. There are no plans to open a donation page.
-If you would like to donate anyway, consider [donating to CERN for KiCad development](https://funding.communitybridge.org/projects/kicad).
+If you would like to donate anyway, consider [donating to KiCad project development](https://funding.communitybridge.org/projects/kicad).
 You can put in a note that InteractiveHtmlBom project sent you their way ;)
