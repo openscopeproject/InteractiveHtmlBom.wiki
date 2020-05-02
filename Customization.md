@@ -2,7 +2,7 @@ InteractiveHtmlBom plugin supports powerful output customization options. Everyt
 
 ## User customization files
 
-There are currently 4 user files supported currently:
+There are currently 4 supported user files:
 * `user.css` - custom css styles and overrides for default ibom styles
 * `user.js` - custom javascript code, see more info below
 * `userheader.html` - custom header injected above ibom contents
