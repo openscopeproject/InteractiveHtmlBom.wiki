@@ -12,6 +12,8 @@ All of these files are expected to be in `web` folder of the plugin, along with 
 
 An example of every file can be found in [`InteractiveHtmlBom/web/user-file-examples`](https://github.com/openscopeproject/InteractiveHtmlBom/tree/master/InteractiveHtmlBom/web/user-file-examples).
 
+Another example is provided [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/151#issuecomment-623083723).
+
 ## Custom javascript
 
 In addition to adding arbitrary javascript code developers can add custom callbacks for some ibom page events.
