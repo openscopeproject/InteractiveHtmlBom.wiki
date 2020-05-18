@@ -22,6 +22,7 @@ See example [`user.js`](https://github.com/openscopeproject/InteractiveHtmlBom/t
 Currently supported events are:
 * highlight change 
 * checkbox state change
+* bom table body change event
 
 **Callback parameters**
 
@@ -47,6 +48,20 @@ CHECKBOX_CHANGE_EVENT
     checkbox: checkbox, // string
     refs: [(ref, id), ...], // array of tuples
     state: 'checked' or 'unchecked' // string
+  }
+}
+```
+
+BOM_BODY_CHANGE_EVENT
+
+```
+{
+  eventType: 'bomBodyChangeEvent',
+  args: {
+    filter: filter,  // contents of filter textbox
+    reflookup: reflookup,  // contents of ref lookup textbox
+    checkboxes: ['checkbox1', 'checkbox2', ...],  // array of checkbox names
+    bommode: "grouped", "ungrouped", "netlist" // string
   }
 }
 ```
