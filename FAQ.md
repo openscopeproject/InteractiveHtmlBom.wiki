@@ -25,6 +25,8 @@ argument. Unfortunately that means that this will not be fixed any time soon.
 
 Here is a bug for Edge about this issue: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/8816771/
 
+Note: this doesn't apply to Chromium based Edge, LocalStorage works there just fine. I recommend updating to latest Edge version.
+
 ### Q. Something doesn't work. How do I file a bug?
 
 Open a bug here on github. General software bug reporting rules apply, make sure to describe in most
