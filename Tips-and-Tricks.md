@@ -5,6 +5,8 @@ this plugin depends on graphical environment to work, even in command line mode.
 when you are trying to run it in headless environment like a remote CI server. Workaround is to install
 a dummy X server and point python process to it.
 
+_Note: reason #2 in comment linked above is no longer relevant as config is not read in cli mode._
+
 Xvfb is one of such fake X servers and is available on most distributions. It provides an easy to use 
 `xvfb-run` utility that launches any process in an X environment with valid `$DISPLAY`.
 
@@ -38,3 +40,7 @@ A bit more context is available in [issue #65](https://github.com/openscopeproje
 
 User [@zen](https://github.com/zen) shared Drone CI/CD plugin that runs InteractiveHtmlBom:
 https://hub.docker.com/r/surgecloud/drone-kicad-ibom/
+
+### Alternative option
+
+Another way to avoid dependency on graphical server is to set `INTERACTIVE_HTML_BOM_NO_DISPLAY` environment variable. Do so at your own risk as this does not solve wxgtk bugs. If you run into problems with unicode filenames try running ibom without the variable set and see if the issue reproduces.
