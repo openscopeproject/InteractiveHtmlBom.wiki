@@ -10,10 +10,6 @@ There are currently 4 supported user files:
 
 All of these files are expected to be in `web` folder of the plugin, along with `ibom.html`, `ibom.css` and others.
 
-An example of every file can be found in [`InteractiveHtmlBom/web/user-file-examples`](https://github.com/openscopeproject/InteractiveHtmlBom/tree/master/InteractiveHtmlBom/web/user-file-examples).
-
-Another example is provided [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/151#issuecomment-623083723).
-
 ## Custom javascript
 
 In addition to adding arbitrary javascript code developers can add custom callbacks for some ibom page events.
@@ -70,3 +66,11 @@ BOM_BODY_CHANGE_EVENT
 See [`DATAFORMAT`](https://github.com/openscopeproject/InteractiveHtmlBom/blob/master/DATAFORMAT.md) doc for more info about `pcbdata`.
 
 Backwards incompatible changes to the events API will be avoided if possible and documented here.
+
+## Examples
+
+An example of every file can be found in [`InteractiveHtmlBom/web/user-file-examples`](https://github.com/openscopeproject/InteractiveHtmlBom/tree/master/InteractiveHtmlBom/web/user-file-examples).
+
+How to add a logo: [#151](https://github.com/openscopeproject/InteractiveHtmlBom/issues/151#issuecomment-623083723).
+
+How to rebind highlighting to mouse click instead of hover: [#88](https://github.com/openscopeproject/InteractiveHtmlBom/issues/88#issuecomment-650539158)
