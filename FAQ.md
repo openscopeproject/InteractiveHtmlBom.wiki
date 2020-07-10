@@ -13,6 +13,16 @@ and you will get a warning about unpatched KiCad version. Just upgrade to 5.0.1 
 
 Latest distributions including but not limited to Ubuntu and Mint stopped providing wxPython package built against GTK2 and only provide one built against GTK3. Update to KiCad 5.1 which uses GTK3 on Linux. For previous versions you are limited to using the plugin from command line.
 
+### Q. I updated plugin to a recent version and nothing changed or plugin behaves incorrectly
+
+1. Whenever you update always completely delete the old folder and place new release. You can retain `config.ini` file if you want to save your settings, place it in the same path it was before the update. If you use local git checkout then just skip to step 2 after updating revision.
+2. Always restart KiCad completely (including project manager) after an update.
+
+### Q. I am using KiCad nightly build and plugin doesn't work
+
+First of all make sure you are using latest version of plugin from master branch, not a release version. KiCad nightly changes fast enough that it doesn't make sense to issue a release for each small update that breaks the plugin. But I do make compatibility fixes as fast as I notice problems with the nightly so chances are your issue is already fixed. 
+If you are on latest revision and it still doesn't work, file an issue.
+
 ### Q. Generated BOM page doesn't work in IE/Opera/Netscape/Samsung browser/Kindle/My microwave that can run DOOM 3D
 
 Sorry, only major browsers are supported and tested. And I'll sooner put development effort into making the page work on your microwave than in IE.
