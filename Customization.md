@@ -74,3 +74,5 @@ An example of every file can be found in [`InteractiveHtmlBom/web/user-file-exam
 How to add a logo: [#151](https://github.com/openscopeproject/InteractiveHtmlBom/issues/151#issuecomment-623083723).
 
 How to rebind highlighting to mouse click instead of hover: [#88](https://github.com/openscopeproject/InteractiveHtmlBom/issues/88#issuecomment-650539158)
+
+How to hide specific columns: [#167](https://github.com/openscopeproject/InteractiveHtmlBom/issues/167#issuecomment-722824929)
