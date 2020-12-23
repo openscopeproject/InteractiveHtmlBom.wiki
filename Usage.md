@@ -38,6 +38,10 @@ or
 ```shell
 python3 path/to/InteractiveHtmlBom/generate_interactive_bom.py path/to/board.kicad_pcb
 ```
+If you use python3 you can also add a symlink to `generate_interactive_bom.py` to a location on your `$PATH`, for example `/usr/local/bin` and then invoke the script from any location:
+```shell
+generate_interactive_bom.py path/to/board.kicad_pcb
+```
 
 
 On windows the trick is to use python that is bundled with KiCad so the command
