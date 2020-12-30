@@ -39,7 +39,7 @@ Using `C:\Program Files\KiCad\share\kicad\scripting\plugins` is not recommended 
 
 1. Download
 [latest release](http://github.com/openscopeproject/InteractiveHtmlBom/releases)
-or clone plugin repository in a directory of your choice
+or clone plugin repository in a directory of your choice. If you use KiCad nightly version then you have to clone the repository or download the latest [development version](https://github.com/openscopeproject/InteractiveHtmlBom/archive/master.zip) of the plugin.
 2. Create a symlink in
 one of KiCad's plugin directories to the `InteractiveHtmlBom` folder. 
     * For MacOS and Linux, use the command `ln -s <target> <link>`
