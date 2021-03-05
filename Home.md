@@ -13,6 +13,7 @@ Generated html page is fully self contained, doesn't need internet connection to
 Wiki overview:
 * [Installation page](Installation) explains how to install the plugin.
 * [Usage page](Usage) explains how to use it.
+* [Compatibility page](Compatibility) lists supported ECAD software and has some information on adding support for new formats.
 * [Customization page](Customization) has information about developing custom style and functionality.
 * [Tips and Tricks](Tips-and-Tricks) contains random useful tidbits of information.
 * [FAQ page](FAQ) is useful to glance over before you report an issue or ask a question.
