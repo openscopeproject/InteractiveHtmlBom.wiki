@@ -73,6 +73,11 @@ also you won't have to share what is possibly proprietary information.
 _Note: don't remove edge cut drawings. You can replace them with a simple box around
 problem area._
 
+### Q. Can you add support for \<my favorite ECAD software\>?
+
+Maybe. But if you do it yourself I will definitely review it and merge when it's polished.
+See some notes on how to integrate in [compatibility](https://github.com/openscopeproject/InteractiveHtmlBom/wiki/Compatibility) page.
+
 ### Q. I have other question. What is the best way to contact you?
 
 Feel free to ask your question over at [kicad.info thread about this plugin](https://forum.kicad.info/t/interactive-html-bom-plugin-for-kicad-5-0/11713). Unless you are sure you've encountered a bug, in which case see the question above.
