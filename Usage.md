@@ -66,6 +66,20 @@ If you don't have KiCad installed you may need to install wxpython library.
 pip install wxpython
 ```
 
+**Note for Eagle/Fusion360 users**
+
+Use Funkenjaeger's [ulp script](https://github.com/Funkenjaeger/brd2json) to generate json file and pass it to the script:
+
+```shell
+python .../generate_interactive_bom.py .../board.json
+```
+
+Make sure you have the dependencies beforehand:
+
+```shell
+pip install wxpython jsonschema
+```
+
 ### Command line options
 
 All of the options that are configurable from the plugin settings dialog are also available 
