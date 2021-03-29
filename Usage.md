@@ -197,6 +197,10 @@ Clicking on `Copy bom table to clipboard` button (located to the right of filter
 will copy tab separated values into clipboard. You can simply paste that data into Excel/Calc/Google sheets
 or any other spreadsheet software.
 
+Clicking on bom column header cycles through sort modes of the table by that column. Note the small arrow indicator of the sorting order in the top right of the column header.
+
+Double clicking checkbox column header sets/unsets all checkboxes in that column.
+
 ### Touch support
 
 Pinch zoom and drag panning is supported.
