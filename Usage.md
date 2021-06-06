@@ -201,6 +201,10 @@ Clicking on bom column header cycles through sort modes of the table by that col
 
 Double clicking checkbox column header sets/unsets all checkboxes in that column.
 
+Drag column header to reorder columns.
+
+Columns can be selectively hidden in the menu accessed from the top left corner of the bom table. 
+
 ### Touch support
 
 Pinch zoom and drag panning is supported.
