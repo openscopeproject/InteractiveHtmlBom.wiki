@@ -26,6 +26,12 @@ import pcbnew
 print(pcbnew.PLUGIN_DIRECTORIES_SEARCH)
 ```
 
+For Kicad nightly (v5.99) there is a special menu item to open the plugin folder directly
+
+`Tools → External Plugins → Open Plugin Directory`
+
+As well as a corresponding button in `Action Plugins` pane of the preferences dialog.
+
 #### Non-Writable Folder Problems
 
 It is recommended to chose a directory that is writable by the user that runs KiCad.
