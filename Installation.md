@@ -1,3 +1,11 @@
+### KiCad v6 users
+
+Install the plugin from KiCad's official repository in Plugin and Content Manager. 
+
+![Plugin and Content Manager](https://i.imgur.com/8IhIiBS.png)
+
+Easy as 2 clicks. Everyone else continue reading.
+
 ### Where to install
 
 KiCad's Pcbnew plugins can be placed in several places, depending on platform.
