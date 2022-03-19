@@ -6,6 +6,8 @@ Install the plugin from KiCad's official repository in Plugin and Content Manage
 
 Easy as 2 clicks. Everyone else continue reading.
 
+_Note, 6.99 is not v6 and has already significantly diverged from stable release. I try to keep up with the changes but I don't publish them to the plugin manager repository. If you are using 6.99 nightly you will have to install manually as described below. In case of issues report them [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/282), but first make sure that you have latest kicad nightly and latest version of the plugin from git, not a published release._
+
 ### Where to install
 
 KiCad's Pcbnew plugins can be placed in several places, depending on platform.
