@@ -36,7 +36,7 @@ import pcbnew
 print(pcbnew.PLUGIN_DIRECTORIES_SEARCH)
 ```
 
-For Kicad nightly (v5.99) there is a special menu item to open the plugin folder directly
+For Kicad v6 and nightly (v6.99) there is a special menu item to open the plugin folder directly
 
 `Tools → External Plugins → Open Plugin Directory`
 
