@@ -214,6 +214,7 @@ Pinch zoom and drag panning is supported.
 Html page supports keyboard shortcuts to perform most tasks:
 
 *  `ArrowUp` / `ArrowDown` scroll through the bom table
+*  `ArrowLeft` / `ArrowRight` rotate the board
 *  `Alt-R` focuses reference lookup field
 *  `Alt-F` focuses filter field
 *  `Alt-Z` switches to bom only view
