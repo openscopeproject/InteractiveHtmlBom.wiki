@@ -76,3 +76,5 @@ How to add a logo: [#151](https://github.com/openscopeproject/InteractiveHtmlBom
 How to rebind highlighting to mouse click instead of hover: [#88](https://github.com/openscopeproject/InteractiveHtmlBom/issues/88#issuecomment-650539158)
 
 How to hide specific columns: [#167](https://github.com/openscopeproject/InteractiveHtmlBom/issues/167#issuecomment-722824929)
+
+How to url-ify links in bom table: [#82](https://github.com/openscopeproject/InteractiveHtmlBom/issues/82#issuecomment-1228665488)
