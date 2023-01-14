@@ -68,7 +68,26 @@ pip install wxpython
 
 **Note for Eagle/Fusion360 users**
 
-Use Funkenjaeger's [ulp script](https://github.com/Funkenjaeger/brd2json) to generate json file and pass it to the script:
+Thanks to [Funkenjaeger](https://github.com/Funkenjaeger)'s contribution ibom now supports eagle/fusion360 board files natively.
+
+Pass the board file directly to the script:
+
+```shell
+python .../generate_interactive_bom.py .../board.brd
+```
+
+Make sure you have the dependencies beforehand:
+
+```shell
+pip install wxpython jsonschema
+```
+
+Previous method with [ulp script](https://github.com/Funkenjaeger/brd2json) is now deprecated.
+
+
+**Note for Allegro PCB designer users**
+
+Use [juulsA](https://github.com/juulsA)'s [skill script](https://github.com/juulsA/exportJson) to generate json file and pass it to the script:
 
 ```shell
 python .../generate_interactive_bom.py .../board.json
