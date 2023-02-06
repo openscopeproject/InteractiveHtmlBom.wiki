@@ -41,6 +41,9 @@ A bit more context is available in [issue #65](https://github.com/openscopeproje
 User [@zen](https://github.com/zen) shared Drone CI/CD plugin that runs InteractiveHtmlBom:
 https://hub.docker.com/r/surgecloud/drone-kicad-ibom/
 
+There is also a [**@Granjow**](https://github.com/Granjow)'s Dockerfile for a container image with xvfb and ibom:
+https://git.granjow.net/escape/rnd/docker-interactive-bom
+
 ### Alternative option
 
 Another way to avoid dependency on graphical server is to set `INTERACTIVE_HTML_BOM_NO_DISPLAY` environment variable. Do so at your own risk as this does not solve wxgtk bugs. If you run into problems with unicode filenames try running ibom without the variable set and see if the issue reproduces.
