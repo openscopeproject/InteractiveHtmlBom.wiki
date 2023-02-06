@@ -41,7 +41,7 @@ A bit more context is available in [issue #65](https://github.com/openscopeproje
 User [@zen](https://github.com/zen) shared Drone CI/CD plugin that runs InteractiveHtmlBom:
 https://hub.docker.com/r/surgecloud/drone-kicad-ibom/
 
-There is also a [**@Granjow**](https://github.com/Granjow)'s Dockerfile for a container image with xvfb and ibom:
+There is also [**@Granjow**](https://github.com/Granjow)'s Dockerfile for a container image with xvfb and ibom:
 https://git.granjow.net/escape/rnd/docker-interactive-bom
 
 ### Alternative option
