@@ -51,7 +51,7 @@ will look like this:
 path/to/kicad/bin/python.exe .../generate_interactive_bom.py .../board.kicad_pcb
 ```
 
-**Note for EasyEDA users**
+### Note for EasyEDA users
 
 For EasyEDA projects you first need to get the source file (go to board editor, `Document` -> 
 `EasyEDA File Source...` and click download) then pass downloaded json file's location as a parameter to
@@ -66,7 +66,9 @@ If you don't have KiCad installed you may need to install wxpython library.
 pip install wxpython
 ```
 
-**Note for Eagle/Fusion360 users**
+**EasyEDA Pro is not supported** because it has different file format and no documentation.
+
+### Note for Eagle/Fusion360 users
 
 Thanks to [Funkenjaeger](https://github.com/Funkenjaeger)'s contribution ibom now supports eagle/fusion360 board files natively.
 
@@ -85,7 +87,7 @@ pip install wxpython jsonschema
 Previous method with [ulp script](https://github.com/Funkenjaeger/brd2json) is now deprecated.
 
 
-**Note for Allegro PCB designer users**
+### Note for Allegro PCB designer users
 
 Use [juulsA](https://github.com/juulsA)'s [skill script](https://github.com/juulsA/exportJson) to generate json file and pass it to the script:
 
