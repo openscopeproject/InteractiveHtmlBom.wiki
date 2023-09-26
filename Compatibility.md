@@ -10,6 +10,7 @@ Here is full compatibility matrix:
 | Kicad 6 (5.99)    | Script + plugin                                    | pcbnew module (comes with Kicad)                                                                                   |
 | EasyEDA           | Script only                                        | wxpython (`pip install wxpython`) |
 | Eagle / Fusion360 | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), Funkenjaeger's [ulp script](https://github.com/Funkenjaeger/brd2json) |
+| Allegro           | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), juulsA's [skill script](https://github.com/juulsA/exportJson) |
 
 How to use the plugin as a script or as Kicad action plugin is explained in
 [Usage](https://github.com/openscopeproject/InteractiveHtmlBom/wiki/Usage) page.
