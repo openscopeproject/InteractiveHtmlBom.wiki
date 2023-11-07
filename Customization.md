@@ -71,7 +71,7 @@ Backwards incompatible changes to the events API will be avoided if possible and
 
 An example of every file can be found in [`InteractiveHtmlBom/web/user-file-examples`](https://github.com/openscopeproject/InteractiveHtmlBom/tree/master/InteractiveHtmlBom/web/user-file-examples).
 
-How to add a logo: [#151](https://github.com/openscopeproject/InteractiveHtmlBom/issues/151#issuecomment-623083723).
+How to add a logo: [#430](https://github.com/openscopeproject/InteractiveHtmlBom/issues/430#issuecomment-1795714408).
 
 How to rebind highlighting to mouse click instead of hover: [#88](https://github.com/openscopeproject/InteractiveHtmlBom/issues/88#issuecomment-650539158)
 
