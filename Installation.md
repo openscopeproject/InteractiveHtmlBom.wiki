@@ -1,12 +1,20 @@
-### KiCad v6 users
+# KiCad v6 and later users
 
 Install the plugin from KiCad's official repository in Plugin and Content Manager. 
 
 ![Plugin and Content Manager](https://i.imgur.com/8IhIiBS.png)
 
-Easy as 2 clicks. Everyone else continue reading.
+Easy as 2 clicks. 
 
-_Note, 6.99 is not v6 and has already significantly diverged from stable release. I try to keep up with the changes but I don't publish them to the plugin manager repository. If you are using 6.99 nightly you will have to install manually as described below. In case of issues report them [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/282), but first make sure that you have latest kicad nightly and latest version of the plugin from git, not a published release._
+# Eagle/Fusion360/EasyEDA/Allegro Cadence users
+
+Install InteractiveHtmlBom from pypi:
+
+`python -m pip install InteractiveHtmlBom`
+
+# KiCad nightly users and developers
+
+_Note, 7.99 is not v7 and has already significantly diverged from stable release. I try to keep up with the changes but I don't publish them to the plugin manager repository. If you are using 7.99 nightly you will have to install manually as described below. In case of issues report them [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/282), but first make sure that you have latest kicad nightly and latest version of the plugin from git, not a published release._
 
 ### Where to install
 
@@ -36,7 +44,7 @@ import pcbnew
 print(pcbnew.PLUGIN_DIRECTORIES_SEARCH)
 ```
 
-For Kicad v6 and nightly (v6.99) there is a special menu item to open the plugin folder directly
+For Kicad v6 and later there is a special menu item to open the plugin folder directly
 
 `Tools → External Plugins → Open Plugin Directory`
 
