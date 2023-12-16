@@ -12,6 +12,8 @@ Install InteractiveHtmlBom from pypi:
 
 `python -m pip install InteractiveHtmlBom`
 
+Linux users can add `--user` flag if touching system libs is undesirable. `pip` will generate `generate_interactive_bom` executable in your system (or user) `bin` path. You can use that instead of `python3 .../generate_interactive_bom.py ...` invocation.
+
 # KiCad nightly users and developers
 
 _Note, 7.99 is not v7 and has already significantly diverged from stable release. I try to keep up with the changes but I don't publish them to the plugin manager repository. If you are using 7.99 nightly you will have to install manually as described below. In case of issues report them [here](https://github.com/openscopeproject/InteractiveHtmlBom/issues/282), but first make sure that you have latest kicad nightly and latest version of the plugin from git, not a published release._
