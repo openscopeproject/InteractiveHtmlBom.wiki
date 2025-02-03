@@ -101,6 +101,20 @@ Make sure you have the dependencies beforehand:
 pip install wxpython jsonschema
 ```
 
+### Note for Altium Designer designer users
+
+Use zharovdv's [altium script](https://github.com/zharovdv/InteractiveHTMLBOM4Altium2) to generate `JSON Generic` file and pass it to the script:
+
+```shell
+python .../generate_interactive_bom.py .../board.json
+```
+
+Make sure you have the dependencies beforehand:
+
+```shell
+pip install wxpython jsonschema
+```
+
 ### Command line options
 
 All of the options that are configurable from the plugin settings dialog are also available 
