@@ -1,9 +1,9 @@
 You can use this plugin as installed Pcbnew Action Plugin or from command line as a standalone
 script.
 
-For EasyEDA projects you can only use it as a standalone script.
+For EasyEDA/Allegro/Altium/Eagle/Fusion360 projects you can only use it as a standalone script.
 
-### Installed plugin
+### Installed KiCad plugin
 
 Open Pcbnew. Draw your board, make sure it has edges drawn on Edge.Cuts layer.
 
@@ -26,23 +26,19 @@ and will apply next time you use the plugin.
 
 ### Standalone script
 
-First determine which python version your KiCad installation supports. Go to `Help->About KiCad->Show version info` in main KiCad window and search for string `KICAD_SCRIPTING_PYTHON3`. If it says `ON` then you should use python3, otherwise python2.
-As of last update of this page only linux builds for recent distributions support python3, old linux builds, win and osx are still on python2. This plugin supports all platforms and python version combinations.
+Note: KiCad versions 5.1 and older use python 2 on some systems, 6.0 and newer are all on python 3.
+
+Recommended way to install InteractiveHtmlBom for usage as a script is from `pip`. It will create a `generate_interactive_bom` executable and put it on your path if pip is configured to do so. But you can also use the files from the repository directly and invoke the script like this:
+
+```shell
+python path/to/InteractiveHtmlBom/generate_interactive_bom.py ...
+```
 
 On Linux simply run this in terminal:
 
 ```shell
-python2 path/to/InteractiveHtmlBom/generate_interactive_bom.py path/to/board.kicad_pcb
+generate_interactive_bom path/to/board.kicad_pcb
 ```
-or
-```shell
-python3 path/to/InteractiveHtmlBom/generate_interactive_bom.py path/to/board.kicad_pcb
-```
-If you use python3 you can also add a symlink to `generate_interactive_bom.py` to a location on your `$PATH`, for example `/usr/local/bin` and then invoke the script from any location:
-```shell
-generate_interactive_bom.py path/to/board.kicad_pcb
-```
-
 
 On windows the trick is to use python that is bundled with KiCad so the command
 will look like this:
