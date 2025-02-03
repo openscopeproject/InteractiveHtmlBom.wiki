@@ -9,11 +9,14 @@ Here is full compatibility matrix:
 | Kicad 5.1         | Script + plugin                                    | pcbnew module (comes with Kicad)                                                                                   |
 | Kicad 6 (5.99)    | Script + plugin                                    | pcbnew module (comes with Kicad)                                                                                   |
 | EasyEDA           | Script only                                        | wxpython (`pip install wxpython`) |
-| Eagle / Fusion360 | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), Funkenjaeger's [ulp script](https://github.com/Funkenjaeger/brd2json) |
+| Eagle / Fusion360 | Script only                                        | wxpython (`pip install wxpython`) |
 | Allegro           | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), juulsA's [skill script](https://github.com/juulsA/exportJson) |
+| Altium Designer   | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), zharovdv's [altium script](https://github.com/zharovdv/InteractiveHTMLBOM4Altium2)  |
 
 How to use the plugin as a script or as Kicad action plugin is explained in
 [Usage](https://github.com/openscopeproject/InteractiveHtmlBom/wiki/Usage) page.
+
+Note: to use with Allegro or Altium Designer you have to first generate a compatible json file using the linked scripts and then feed that json file to InteractiveHtmlBom. Altium Designer script also has it's own built in html generator based on InteractiveHtmlBom but it is developed/maintained separately and may diverge in feature set in the future.
 
 ### How to integrate
 
