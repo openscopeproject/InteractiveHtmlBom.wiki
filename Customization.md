@@ -73,8 +73,8 @@ An example of every file can be found in [`InteractiveHtmlBom/web/user-file-exam
 
 How to add a logo: [#430](https://github.com/openscopeproject/InteractiveHtmlBom/issues/430#issuecomment-1795714408).
 
-How to rebind highlighting to mouse click instead of hover: [#88](https://github.com/openscopeproject/InteractiveHtmlBom/issues/88#issuecomment-650539158)
-
 How to hide specific columns: [#167](https://github.com/openscopeproject/InteractiveHtmlBom/issues/167#issuecomment-722824929)
+
+How to make the table header sticky: [#405](https://github.com/openscopeproject/InteractiveHtmlBom/issues/405#issuecomment-1664787865)
 
 Allow slower double click on column header: [#377](https://github.com/openscopeproject/InteractiveHtmlBom/issues/377#issuecomment-1512324884)
