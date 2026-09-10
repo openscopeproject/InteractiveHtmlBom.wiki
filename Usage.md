@@ -123,30 +123,15 @@ Example: `--extra-fields "MFG\,MFG#,VEND1\,VEND1#"` will yield fields with names
 
 This is the output of `--help` flag as of editing this page:
 ```
-usage: generate_interactive_bom.py [-h] [--show-dialog] [--version] [--dark-mode]
-                                   [--hide-pads] [--show-fabrication]
-                                   [--hide-silkscreen]
-                                   [--highlight-pin1 [{none,all,selected}]]
-                                   [--no-redraw-on-drag]
-                                   [--board-rotation BOARD_ROTATION]
-                                   [--offset-back-rotation] [--checkboxes CHECKBOXES]   
-                                   [--bom-view {bom-only,left-right,top-bottom}]        
-                                   [--layer-view {F,FB,B}] [--no-compression]
-                                   [--no-browser] [--dest-dir DEST_DIR]
-                                   [--name-format NAME_FORMAT] [--include-tracks]       
-                                   [--include-nets] [--sort-order SORT_ORDER]
-                                   [--blacklist BLACKLIST] [--no-blacklist-virtual]     
-                                   [--blacklist-empty-val]
-                                   [--netlist-file NETLIST_FILE]
-                                   [--extra-data-file EXTRA_DATA_FILE]
-                                   [--extra-fields EXTRA_FIELDS]
-                                   [--show-fields SHOW_FIELDS]
-                                   [--group-fields GROUP_FIELDS]
-                                   [--normalize-field-case]
-                                   [--variant-field VARIANT_FIELD]
-                                   [--variants-whitelist VARIANTS_WHITELIST]
-                                   [--variants-blacklist VARIANTS_BLACKLIST]
-                                   [--dnp-field DNP_FIELD]
+usage: generate_interactive_bom.py [-h] [--show-dialog] [--kicad-variant KICAD_VARIANT] [--version] [--dark-mode] [--no-dark-mode] [--hide-pads] [--show-pads] [--show-fabrication]
+                                   [--hide-fabrication] [--hide-silkscreen] [--show-silkscreen] [--highlight-pin1 [{none,all,selected}]] [--no-redraw-on-drag] [--redraw-on-drag]
+                                   [--board-rotation BOARD_ROTATION] [--offset-back-rotation] [--no-offset-back-rotation] [--checkboxes CHECKBOXES]
+                                   [--mark-when-checked MARK_WHEN_CHECKED] [--bom-view {bom-only,left-right,top-bottom}] [--layer-view {F,FB,B}] [--no-compression] [--compression]
+                                   [--no-browser] [--browser] [--use-ini] [--dest-dir DEST_DIR] [--name-format NAME_FORMAT] [--include-tracks] [--exclude-tracks] [--include-nets]
+                                   [--exclude-nets] [--sort-order SORT_ORDER] [--blacklist BLACKLIST] [--no-blacklist-virtual] [--blacklist-virtual] [--blacklist-empty-val]
+                                   [--no-blacklist-empty-val] [--netlist-file NETLIST_FILE] [--extra-data-file EXTRA_DATA_FILE] [--extra-fields EXTRA_FIELDS]
+                                   [--show-fields SHOW_FIELDS] [--group-fields GROUP_FIELDS] [--normalize-field-case] [--no-normalize-field-case] [--variant-field VARIANT_FIELD]
+                                   [--variants-whitelist VARIANTS_WHITELIST] [--variants-blacklist VARIANTS_BLACKLIST] [--dnp-field DNP_FIELD]
                                    file
 
 KiCad InteractiveHtmlBom plugin CLI.
@@ -154,84 +139,85 @@ KiCad InteractiveHtmlBom plugin CLI.
 positional arguments:
   file                  KiCad PCB file
 
-optional arguments:
+options:
   -h, --help            show this help message and exit
-  --show-dialog         Shows config dialog. All other flags will be ignored.
-                        (default: False)
+  --show-dialog         Shows config dialog. All flags except --kicad-variant will be ignored. (default: False)
+  --kicad-variant KICAD_VARIANT
+                        KiCad board variant, empty is default variant. (Only for KiCad v10+) (default: )
   --version             show program's version number and exit
   --dark-mode           Default to dark mode. (default: False)
+  --no-dark-mode        Do not default to dark mode. (default: False)
   --hide-pads           Hide footprint pads by default. (default: False)
+  --show-pads           Show footprint pads by default. (default: False)
   --show-fabrication    Show fabrication layer by default. (default: False)
+  --hide-fabrication    Hide fabrication layer by default. (default: False)
   --hide-silkscreen     Hide silkscreen by default. (default: False)
+  --show-silkscreen     Show silkscreen by default. (default: False)
   --highlight-pin1 [{none,all,selected}]
                         Highlight first pin. (default: none)
   --no-redraw-on-drag   Do not redraw pcb on drag by default. (default: False)
+  --redraw-on-drag      Redraw pcb on drag by default. (default: False)
   --board-rotation BOARD_ROTATION
-                        Board rotation in degrees (-180 to 180). Will be rounded to     
-                        multiple of 5. (default: 0)
+                        Board rotation in degrees (-180 to 180). Will be rounded to multiple of 5. (default: 0)
   --offset-back-rotation
-                        Offset the back of the pcb by 180 degrees (default: False)      
+                        Offset the back of the pcb by 180 degrees (default: False)
+  --no-offset-back-rotation
+                        Do not offset the back of the pcb by 180 degrees (default: False)
   --checkboxes CHECKBOXES
-                        Comma separated list of checkbox columns. (default:
-                        Sourced,Placed)
+                        Comma separated list of checkbox columns. (default: Sourced,Placed)
+  --mark-when-checked MARK_WHEN_CHECKED
+                        Name of the checkbox column used to mark components when checked. (default: )
   --bom-view {bom-only,left-right,top-bottom}
                         Default BOM view. (default: left-right)
   --layer-view {F,FB,B}
                         Default layer view. (default: FB)
   --no-compression      Disable compression of pcb data. (default: False)
+  --compression         Enable compression of pcb data. (default: False)
   --no-browser          Do not launch browser. (default: False)
-  --dest-dir DEST_DIR   Destination directory for bom file relative to pcb file
-                        directory. (default: bom/)
+  --browser             Launch browser. (default: False)
+  --use-ini             Use all run options from ibom ini file. (default: False)
+  --dest-dir DEST_DIR   Destination directory for bom file relative to pcb file directory. (default: bom)
   --name-format NAME_FORMAT
-                        Output file name format supports substitutions: %f : original   
-                        pcb file name without extension. %p : pcb/project title from    
-                        pcb metadata. %c : company from pcb metadata. %r : revision     
-                        from pcb metadata. %d : pcb date from metadata if available,    
-                        file modification date otherwise. %D : bom generation date. %T  
-                        : bom generation time. Extension .html will be added
-                        automatically. (default: ibom)
-  --include-tracks      Include track/zone information in output. F.Cu and B.Cu layers  
-                        only. (default: False)
+                        Output file name format supports substitutions: %f : original pcb file name without extension. %p : pcb/project title from pcb metadata. %c : company from pcb
+                        metadata. %r : revision from pcb metadata. %v : pcb variant. %V : pcb variant or 'default', if empty. %d : pcb date from metadata if available, file
+                        modification date otherwise. %D : bom generation date. %T : bom generation time. Extension .html will be added automatically. (default: ibom)
+  --include-tracks      Include track/zone information in output. F.Cu and B.Cu layers only. (default: False)
+  --exclude-tracks      Exclude track/zone information from output. (default: False)
   --include-nets        Include netlist information in output. (default: False)
+  --exclude-nets        Exclude netlist information from output. (default: False)
   --sort-order SORT_ORDER
-                        Default sort order for components. Must contain "~" once.       
-                        (default: C,R,L,D,U,Y,X,F,SW,A,~,HS,CNN,J,P,NT,MH)
+                        Default sort order for components. Must contain "~" once. (default: C,R,L,D,U,Y,X,F,SW,A,~,HS,CNN,J,P,NT,MH)
   --blacklist BLACKLIST
-                        List of comma separated blacklisted components or prefixes      
-                        with *. E.g. "X1,MH*" (default: )
+                        List of comma separated blacklisted components or prefixes with *. E.g. "X1,MH*" (default: )
   --no-blacklist-virtual
                         Do not blacklist virtual components. (default: False)
+  --blacklist-virtual   Blacklist virtual components. (default: False)
   --blacklist-empty-val
                         Blacklist components with empty value. (default: False)
+  --no-blacklist-empty-val
+                        Do not blacklist components with empty value. (default: False)
   --netlist-file NETLIST_FILE
-                        (Deprecated) Path to netlist or xml file. (default: None)       
+                        (Deprecated) Path to netlist or xml file. (default: None)
   --extra-data-file EXTRA_DATA_FILE
                         Path to netlist or xml file. (default: None)
   --extra-fields EXTRA_FIELDS
-                        Passing --extra-fields "X,Y" is a shortcut for --show-fields    
-                        and --group-fields with values "Value,Footprint,X,Y" (default:  
-                        None)
+                        Passing --extra-fields "X,Y" is a shortcut for --show-fields and --group-fields with values "Value,Footprint,X,Y" (default: None)
   --show-fields SHOW_FIELDS
-                        List of fields to show in the BOM. (default: Value,Footprint)   
+                        List of fields to show in the BOM. (default: Value,Footprint)
   --group-fields GROUP_FIELDS
-                        Fields that components will be grouped by. (default:
-                        Value,Footprint)
+                        Fields that components will be grouped by. (default: Value,Footprint)
   --normalize-field-case
-                        Normalize extra field name case. E.g. "MPN" , "mpn" will be     
-                        considered the same field. (default: False)
+                        Normalize extra field name case. E.g. "MPN" , "mpn" will be considered the same field. (default: False)
+  --no-normalize-field-case
+                        Do not normalize extra field name case. (default: False)
   --variant-field VARIANT_FIELD
-                        Name of the extra field that stores board variant for
-                        component. (default: None)
+                        Name of the extra field that stores board variant for component. (default: None)
   --variants-whitelist VARIANTS_WHITELIST
-                        List of board variants to include in the BOM. Use "<empty>" to  
-                        denote not set or empty value. (default: )
+                        List of board variants to include in the BOM. Use "<empty>" to denote not set or empty value. (default: )
   --variants-blacklist VARIANTS_BLACKLIST
-                        List of board variants to exclude from the BOM. Use "<empty>"   
-                        to denote not set or empty value. (default: )
+                        List of board variants to exclude from the BOM. Use "<empty>" to denote not set or empty value. (default: )
   --dnp-field DNP_FIELD
-                        Name of the extra field that indicates do not populate status.  
-                        Components with this field not empty will be excluded.
-                        (default: )
+                        Name of the extra field that indicates do not populate status. Components with this field not empty will be excluded. (default: )
 ```
 
 ### BOM page mouse actions
