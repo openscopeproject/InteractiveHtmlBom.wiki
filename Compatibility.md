@@ -4,12 +4,9 @@ Here is full compatibility matrix:
 
 | ECAD              | Support                                            | Dependencies                                                                                                       |
 |-------------------|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| Kicad 4           | Script only                                        | pcbnew module (comes with Kicad)                                                                                   |
-| Kicad 5           | Script + plugin (win and mac), Script only (linux) | pcbnew module (comes with Kicad)                                                                                   |
-| Kicad 5.1         | Script + plugin                                    | pcbnew module (comes with Kicad)                                                                                   |
-| Kicad 6 (5.99)    | Script + plugin                                    | pcbnew module (comes with Kicad)                                                                                   |
+| Kicad 6+          | Script + plugin                                    | pcbnew module (comes with Kicad)  |
 | EasyEDA           | Script only                                        | wxpython (`pip install wxpython`) |
-| Eagle / Fusion360 | Script only                                        | wxpython (`pip install wxpython`) |
+| Eagle / Fusion360 | Script + Fusion360 add-in                           | wxpython (`pip install wxpython`). Get add-in [fusion-ibom-export script](https://github.com/PreBurntToast/fusion-ibom-export) |
 | Allegro           | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), juulsA's [skill script](https://github.com/juulsA/exportJson) |
 | Altium Designer   | Script only                                        | wxpython, jsonschema module (`pip install wxpython jsonschema`), zharovdv's [altium script](https://github.com/zharovdv/InteractiveHTMLBOM4Altium2)  |
 
